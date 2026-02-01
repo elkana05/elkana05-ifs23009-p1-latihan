@@ -1,0 +1,1 @@
+# elkana05-ifs23009-p1-latihan
